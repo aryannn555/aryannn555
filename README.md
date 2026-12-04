@@ -40,6 +40,5 @@
   <a href="https://github.com/aryannn555?tab=repositories"><b>repositories</b></a>
 </p>
 
-<sub>Refreshed daily via GitHub Actions ⚡</sub>
 
 </div>
